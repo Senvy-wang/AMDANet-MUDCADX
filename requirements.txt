@@ -1,0 +1,8 @@
+numpy==1.22.4
+scipy==1.7.3
+Pillow==10.4.0
+opencv-python==4.11.0.86
+timm==0.9.7
+tqdm==4.67.1
+tensorboardX==2.6.2.2
+scikit-learn==1.3.2
